@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Top bar */
+.top-bar {
+    background-color: #b8792f;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  .logo-box img {
+    width: 45px;    
+    height: 45px;
+    object-fit: contain;
+}
+}
+    background-color: white;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.menu {
+    color: white;
+    font-size: 26px;
+}
+
+/* Login box */
+.login-container {
+    width: 90%;
+    max-width: 400px;
+    margin: 40px auto;
+    border: 1px solid #cfcfcf;
+    border-radius: 5px;
+    background-color: white;
+}
+
+/* Brown header */
+.login-header {
+    background-color: #b8792f;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Inner content */
+.login-body {
+    padding: 20px;
+}
+
+.login-body label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+.login-body input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 20px;  
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Login button style */
+.login-btn {
+    width: 100%;                 /* full width of the form */
+    padding: 15px 0;             /* tall button */
+    margin top : 25px; 
+    background-color: #b8792f;   /* brown like portal */
+    color: white;                /* text color */
+    border: none;                /* no border */
+    border-radius: 4px;          /* slightly rounded corners */
+    font-size: 16px;             /* text size */
+    font-weight: bold;           /* bold text */
+    cursor: pointer;             /* pointer cursor */
+    transition: background-color 0.3s, transform 0.1s; /* smooth hover/press */
+}
+
+/* Hover effect (when mouse or finger is over it) */
+.login-btn:hover {
+    background-color: #a46d28;   /* slightly darker brown */
+}
+
+/* Press effect (when button is tapped/clicked) */
+.login-btn:active {
+    transform: scale(0.97);      /* shrinks slightly */
+    opacity: 0.9;                /* subtle fade */
+}
+
+  .login-btn:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+}
+    width: 100%;
+    background-color: #b8792f;
+    color: white;
+    border: none;
+    padding: 15px;
+    margin-top: 25px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+/* Links */
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.links a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 14px;
+}
